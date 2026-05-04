@@ -1,0 +1,85 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "[%key:common::config_flow::abort::already_configured_device%]",
+      "no_serial_ports": "No com ports found. The integration needs a valid RS485 device to communicate."
+    },
+    "error": {
+      "cannot_connect": "Unable to connect, please check connection parameters and that inverter is on (in daylight)",
+      "cannot_open_serial_port": "Cannot open serial port, please check and try again",
+      "invalid_serial_port": "Serial port is not a valid device or could not be opened"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "connection_type": "Connection type"
+        },
+        "description": "Select how the inverter is connected"
+      },
+      "serial": {
+        "data": {
+          "port": "RS485 or USB-RS485 adaptor port",
+          "address": "Inverter address"
+        },
+        "description": "The inverter must be connected via an RS485 adaptor. Select the serial port and inverter address."
+      },
+      "tcp": {
+        "data": {
+          "host": "IP address",
+          "port": "TCP port",
+          "address": "Inverter address"
+        },
+        "description": "Connect to the inverter via Ethernet (RS485 to TCP converter)."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "alarm": {
+        "name": "Alarm status"
+      },
+      "current_in_1": {
+        "name": "String 1 current"
+      },
+      "current_in_2": {
+        "name": "String 2 current"
+      },
+      "grid_current": {
+        "name": "Grid current"
+      },
+      "grid_frequency": {
+        "name": "Grid frequency"
+      },
+      "grid_voltage": {
+        "name": "Grid voltage"
+      },
+      "i_leak_dcdc": {
+        "name": "DC-DC leak current"
+      },
+      "i_leak_inverter": {
+        "name": "Inverter leak current"
+      },
+      "power_in_1": {
+        "name": "String 1 power"
+      },
+      "power_in_2": {
+        "name": "String 2 power"
+      },
+      "power_output": {
+        "name": "Power output"
+      },
+      "r_iso": {
+        "name": "Isolation resistance"
+      },
+      "total_energy": {
+        "name": "Total energy"
+      },
+      "voltage_in_1": {
+        "name": "String 1 voltage"
+      },
+      "voltage_in_2": {
+        "name": "String 2 voltage"
+      }
+    }
+  }
+}
